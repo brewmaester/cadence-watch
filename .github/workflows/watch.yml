@@ -1,8 +1,3 @@
-"""
-Watches the WVDEP NSR Permit Applications page for new documents posted
-under Monarch Cloud Campus, LLC (Permit R14-0042, Facility ID 053-00136)
-and sends a push notification via ntfy.sh.
-"""
 import json
 import os
 import re
